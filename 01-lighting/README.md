@@ -29,8 +29,8 @@ Designed in **ETS6** and tested in **KNX Virtual** (official KNX simulator).
 - Commissioning = download the individual address + application, then press the programming button.
 
 ## Screenshots
-![Push button objects](images/01-ets-pushbutton-objects.png)
-![Dimmer objects](images/02-ets-dimmer-objects.png)
-![Push button parameters](images/03-ets-pushbutton-parameters.png)
-![KNX Virtual – devices loaded](images/04-kv-configuration-loaded.png)
-![KNX Virtual – light dimmed](images/05-kv-light-on.png)
+![Push button objects](01-ets-pushbutton-objects.png)
+![Dimmer objects](02-ets-dimmer-objects.png)
+![Push button parameters](03-ets-pushbutton-parameters.png)
+![KNX Virtual – devices loaded](04-kv-configuration-loaded.png)
+![KNX Virtual – light dimmed](05-kv-light-on.png)
