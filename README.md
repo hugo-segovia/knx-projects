@@ -10,3 +10,4 @@ group address table, screenshots and the ETS project file (`.knxproj`).
 | # | Project | Status |
 |---|---|---|
 | 01 | [Basic lighting – switching + dimming](01-lighting/) | ✅ Working |
+| 02 | [Blinds – up / down / stop + position](02-blinds/) | ✅ Working |
