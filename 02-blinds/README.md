@@ -12,8 +12,8 @@ Designed in **ETS6** and tested in **KNX Virtual**.
 ## Devices (manufacturer: KNX Association)
 | Device | Individual address | Location | Setting |
 |---|---|---|---|
-| Push button KliX (D4) | 1.1.1 | Bedroom | CH-1, CH-2, CH-3: Blinds/Shutter – No Feedback |
-| Blinds/Shutter Actuator (D2) | 1.1.2 | Distribution board | CH-1, CH-2, CH-3 |
+| Blinds/Shutter Actuator (D2) | 1.1.1 | Distribution board | CH-1, CH-2, CH-3 |
+| Push button KliX (D4) | 1.1.2 | Bedroom | CH-1, CH-2, CH-3: Blinds/Shutter – No Feedback |
 
 ## Group addresses
 | Address | Name | DPT | Push button (sends) | Actuator (listens) |
