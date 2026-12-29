@@ -7,11 +7,12 @@ Designed in **ETS6** and tested in **KNX Virtual**.
 ## How it works
 Each room is a control chain. Every arrow is a group address:
 
+```text
 Thermostat ──(user mode + setpoints)──► Setpoint manager D15 ◄── Window contact D11
      ▲                                          │ effective mode + setpoint
      │ actual mode + setpoint (feedback)        ▼
-     └──────────────────────────────── Heat controller D16 ──(valve %)──► Valve actuator D6 ──► Heat exchanger D17
-
+     └──────────────────────────── Heat controller D16 ──(valve %)──► Valve actuator D6 ──► Heat exchanger D17
+```
 - The **thermostat** sends the room temperature and what the user asks for (mode and setpoints).
 - The **setpoint manager (D15)** decides the effective setpoint, taking the window into account.
 - The **heat controller (D16)** compares setpoint and room temperature, sets the valve position and sends the actual values back to the thermostat.
@@ -64,7 +65,8 @@ The coupler only passes the group addresses in its filter table, which ETS gener
 - The window contacts were simulated by writing to the window group addresses from the ETS Group Monitor.
 - The simulated room temperature stayed at 17–18 °C during the tests; the valve position proves the control works.
 - Outside temperature was fixed at 17 °C, so frost protection (8 °C) never had to act. Economy mode is not implemented in KNX Virtual.
-
+- The ETS project file is password-protected because it contains a KNX Secure device (the coupler). Project password: `Acoplador`.
+  
 ## What I learned
 - How a KNX HVAC chain works: **user → effective → actual**.
 - **Topology matters**: devices on another segment need a line coupler, and individual addresses must match the real line.
